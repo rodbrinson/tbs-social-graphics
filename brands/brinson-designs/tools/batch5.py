@@ -1,0 +1,125 @@
+from batch2 import build, cta, URL, EV, STD
+from batch3 import STATS
+M = "The math &nbsp;/&nbsp; example"; T = "Plain-English ad terms"; R = "The Ad Account Review"
+
+DAYS = [
+ {"n": 22, "date": "2026-12-31", "li": True,
+  "carousel": [
+   {"bg": "dark", "k": R, "h": "Check 5: where does the ad *send people?*"},
+   {"bg": "light", "h": "The click is only half the trip.", "p": "You paid for it. What they see next decides whether they call."},
+   {"bg": "light", "k": "What we look at", "h": "Four things on the page.", "list": ["Does the page match the ad?", "Is the phone number visible without scrolling?", "Does it load fast on a phone?", "Are calls and forms tracked?"]},
+   {"bg": "light", "k": "How it gets scored", "h": "Green, yellow or red.", "scale": ["A page built for that ad and that call.", "A general service page.", "Your home page."]},
+   {"bg": "deep", "h": "Fixing the page adds nothing to your ad spend.", "hs": 72, "p": "It can be the quickest fix on the list."},
+   cta("Where the ad sends people is check five of five.", 5)],
+  "cap_c": f"We click your ads the way a homeowner would, on a phone, and write down what happens next.\n\nIf the page makes them hunt for a phone number, that is where the leads are going.\n\nFor home service companies spending $1,500 or more a month on ads. Request an Ad Account Review: {URL}",
+  "graphic": {"bg": "deep", "k": "December 31", "h": "Here is to a year of full schedules and clear numbers.", "hs": 78, "p": "Happy New Year's Eve from Brinson Designs.", "foot": "Atlanta, Georgia"},
+  "cap_g": "Happy New Year's Eve from all of us at Brinson Designs.\n\nThank you to every owner and crew we talked with this year. Here is to full schedules and clear numbers in 2027.",
+  "text": {"bg": "deep", "k": M, "h": "What is the most you would pay for a lead if 1 in 4 books?", "hs": 68, "sub": "Start with what one job leaves you, then work backward."},
+  "cap_t": "A question to settle before the year turns: what is the most you would pay for a lead if 1 in 4 of them books?\n\nStart with what one job leaves you and work backward. What number did you land on?"},
+
+ {"n": 23, "date": "2027-01-01", "li": False, "g_time": "10:05",
+  "graphic": {"bg": "deep", "k": "January 1, 2027", "h": "Happy New Year.", "hs": 120, "p": "A new year is a clean page. Decide what you want your marketing to do, then measure it.", "foot": "Atlanta, Georgia"},
+  "cap_g": "Happy New Year from Brinson Designs.\n\nA new year is a clean page. Pick one thing you want your business to do better in 2027 and write it down today. We are rooting for you."},
+
+ {"n": 24, "date": "2027-01-02", "li": False,
+  "carousel": [
+   {"bg": "dark", "k": EV, "h": "Pixel retargeting on a *$1,000 budget.*", "p": "What an Atlanta event taught us, and what a contractor can use."},
+   {"bg": "light", "h": "A small budget has no room for strangers.", "p": "Her earlier cold ad had cost about $100 per ticket."},
+   {"bg": "light", "k": "What we did", "h": "Three moves.", "list": ["Put the pixel to work.", "Aimed the ads at warm audiences.", "Let her own outreach run alongside."]},
+   {"bg": "deep", "k": "The first ad", "h": "The numbers.", "stats": STATS},
+   {"bg": "light", "k": "For a contractor", "h": "Start where it is warm.", "list": ["Install the pixel on every page.", "Build an audience of recent visitors.", "Run one ad to them before anything else."]},
+   cta("Tracking is check two of five.", 2)],
+  "cap_c": f"This comes from an event campaign, so the numbers belong to that event. The order of operations is what carries over.\n\nWhen the budget is small, start with people who already know you. A pixel is how you find them again.\n\nWant to know if yours is working? Request an Ad Account Review: {URL}",
+  "graphic": {"bg": "light", "k": M, "h": "Three fixes, ranked by dollars.", "doc": {"title": "EXAMPLE", "meta": "Per month", "rows": [["1 &nbsp;Block wasted search terms", "$400 back"], ["2 &nbsp;Send ads to a built page", "More calls,<br>same spend"], ["3 &nbsp;Turn on call tracking", "Know what<br>works"]]}, "after": "Start with the one that stops a leak."},
+  "cap_g": "Some fixes are worth more than others. The first ones to make are the ones that stop money from leaking, like clicks from searches that will never become jobs.\n\nThese are example numbers. Your list and your order will be your own.",
+  "text": {"bg": "dark", "k": "For multi-crew companies", "h": "Who on your team can see the ad numbers?", "sub": "The owner, the office manager, or only the agency."},
+  "cap_t": "For companies running more than one crew: who on your team can see the ad numbers?\n\nIf the answer is only the agency, the people booking your jobs are working without half the picture. Who should have access at your company?"},
+
+ {"n": 25, "date": "2027-01-03", "li": False,
+  "carousel": [
+   {"bg": "dark", "k": T, "h": "What page one of your monthly ad report *should show.*", "hs": 72},
+   {"bg": "light", "k": "Line 1", "h": "What you spent.", "p": "Google and Meta, shown separately from any fee."},
+   {"bg": "light", "k": "Line 2", "h": "How many real leads came in.", "p": "Calls, forms and messages."},
+   {"bg": "deep", "k": "Line 3", "h": "What each lead cost.", "sub": "Spend divided by real leads."},
+   {"bg": "light", "k": "Line 4", "h": "What changed and what is next.", "p": "One or two sentences in plain English."},
+   {"bg": "dark", "h": "Everything else belongs on page two.", "hs": 70, "doc": {"title": "PAGE ONE", "meta": "Four lines", "rows": [["Spend", "By platform"], ["Leads", "Calls, forms, messages"], ["Cost per lead", "One number"], ["Next step", "In plain English"]]}},
+   cta("Where the money went is check three of five.", 3)],
+  "cap_c": f"A good ad report answers four questions on the first page: what did we spend, how many leads came in, what did each one cost, and what happens next.\n\nIf yours opens with impressions, ask for a new first page.\n\nWant yours read with you? Request an Ad Account Review: {URL}",
+  "graphic": {"bg": "dark", "k": EV, "h": "About $11,500 to $14,700 in new ticket sales.", "hs": 66, "doc": {"title": "IN THE ROOM", "meta": "Atlanta, 2026", "rows": [["Budget", "$1,000 on Meta"], ["Tickets, Aug 14", "21"], ["Tickets, Oct 7", "82"]], "call": "The ads and her own outreach did this together."}},
+  "cap_g": "An event result from 2026, so the numbers are that event's alone. A $1,000 Meta budget and her own outreach ran together, and ticket sales went from 21 to 82 between Aug 14 and Oct 7.\n\nThat was about $11,500 to $14,700 in new ticket sales.",
+  "text": {"bg": "deep", "k": R, "h": "What happens on the 15-minute call.", "sub": "We show you the scorecard, explain each color, and walk through your top three fixes."},
+  "cap_t": f"What happens on the 15-minute call: we show you the one-page scorecard, explain each color, and walk through your top three fixes.\n\nThen it is your decision what to do with it. Request yours: {URL}"},
+
+ {"n": 26, "date": "2027-01-04", "li": True,
+  "carousel": [
+   {"bg": "dark", "k": "Red flags", "h": "Changing agencies? Get *four things* in writing first.", "hs": 76},
+   {"bg": "light", "k": "One", "h": "The ad accounts.", "p": "Ownership moved to you, with you as admin, before the contract ends."},
+   {"bg": "light", "k": "Two", "h": "The pixel and tracking.", "p": "Installed under your account, so your audience history stays with you."},
+   {"bg": "deep", "k": "Three", "h": "The landing pages.", "p": "Find out who owns them and whether they stay live after you leave."},
+   {"bg": "light", "k": "Four", "h": "The data.", "p": "Lead lists, call recordings and past reports, exported and sent to you."},
+   {"bg": "dark", "h": "Keep this list.", "doc": {"title": "HANDOVER CHECKLIST", "meta": "In writing", "rows": [["Ad accounts in your name", "[]"], ["Pixel and tracking under your account", "[]"], ["Landing pages stay live", "[]"], ["Data exported to you", "[]"]]}},
+   cta("Who owns the account is check one of five.", 1)],
+  "cap_c": f"Leaving an agency is easier when you ask for the handover before you give notice.\n\nFour things should end up in your hands: the ad accounts, the pixel and tracking, the landing pages and your data.\n\nNot sure what you own today? Request an Ad Account Review: {URL}",
+  "graphic": {"bg": "deep", "k": T, "h": "Warm audiences, in contractor terms.", "list": ["Past customers.", "People who got an estimate.", "People who visited your website.", "People who follow your page."]},
+  "cap_g": "A warm audience is anyone who already knows your name: past customers, people who got an estimate, website visitors and followers.\n\nAds to them usually come before ads to strangers. Ask whether yours are set up.",
+  "text": {"bg": "dark", "k": M, "h": "What does one extra booked job a month pay for?", "hs": 72, "sub": "Example: one extra $6,000 job at 35% leaves $2,100 a month."},
+  "cap_t": "Example: one extra $6,000 job a month at a 35% margin leaves $2,100. Over a year that is $25,200.\n\nThat is the size of the prize for getting one more job out of the same ad budget. What would one more job a month be worth to you?"},
+
+ {"n": 27, "date": "2027-01-05", "li": True,
+  "carousel": [
+   {"bg": "dark", "k": "Monthly ad management", "h": "What working with us *looks like.*"},
+   {"bg": "light", "k": "Your account", "h": "It stays in your name.", "p": "You are the admin. We work inside it with access you can remove."},
+   {"bg": "light", "k": "Your card", "h": "Google and Meta bill you directly.", "p": "Ad spend never passes through us."},
+   {"bg": "deep", "k": "Our fee", "h": "Separate, on its own line.", "p": "You always know what the ads cost and what we cost."},
+   {"bg": "light", "k": "Every month", "h": "A first page you can read.", "list": ["What you spent, by platform.", "How many real leads came in.", "What each lead cost.", "What we are doing next."]},
+   {"bg": "dark", "h": "It starts with the review.", "p": "Five checks, one page, 15 minutes. Then you decide.", "url": True}],
+  "cap_c": f"If we manage your ads, three things are true from day one. The account stays in your name. Google and Meta bill your card directly. Our fee is separate and on its own line.\n\nIt starts with an Ad Account Review, for home service companies spending $1,500 or more a month on ads: {URL}",
+  "graphic": {"bg": "dark", "k": "Red flags", "h": "Four on one card.", "doc": {"title": "RED FLAGS", "meta": "Check yours", "rows": [["The agency owns the ad account", "[]"], ["No call tracking", "[]"], ["Ads go to the home page", "[]"], ["One fee line hides the ad spend", "[]"]]}},
+  "cap_g": "Four red flags in an ad setup, on one card. Any one of them is worth a conversation with whoever runs your ads.\n\nHow many apply to you?",
+  "text": {"bg": "deep", "k": T, "h": "Local Services Ads and regular Google ads are two different things.", "hs": 62, "sub": "One charges per lead. The other charges per click."},
+  "cap_t": "Local Services Ads sit at the very top of Google with a badge, and you pay per lead. Regular Google search ads sit below them, and you pay per click.\n\nMany home service companies can run both. Do you know which one you are paying for?"},
+
+ {"n": 28, "date": "2027-01-06", "li": True,
+  "carousel": [
+   {"bg": "dark", "k": M, "h": "One full month, *start to finish.*", "p": "Spend, leads, booked jobs, cost per job."},
+   {"bg": "light", "k": "Spend", "h": "What went out.", "doc": {"title": "EXAMPLE MONTH", "meta": "Plumbing", "rows": [["Google", "$2,400"], ["Meta", "$900"], ["Management fee", "$800"], ["Total", "$4,100", "hi"]]}},
+   {"bg": "light", "k": "Leads", "h": "What came in.", "doc": {"title": "EXAMPLE MONTH", "meta": "Plumbing", "rows": [["Calls", "26"], ["Forms", "9"], ["Messages", "5"], ["Real leads", "40", "hi"]]}},
+   {"bg": "deep", "k": "Jobs", "h": "What got booked.", "sub": "40 leads, 12 booked jobs. That is 3 in 10."},
+   {"bg": "dark", "k": "The answer", "h": "What each one cost.", "doc": {"title": "EXAMPLE RESULT", "meta": "Plumbing", "rows": [["Total cost", "$4,100"], ["Cost per lead", "$102.50"], ["Cost per booked job", "About $342", "hi"]]}},
+   cta("What a lead costs is check four of five.", 4)],
+  "cap_c": f"This is what a full month looks like when every number is on the table. It is an example, and the layout is what to copy.\n\nIf you can fill in these four boxes for your own company, you are in control of your ad budget.\n\nWant help filling them in? Request an Ad Account Review: {URL}",
+  "graphic": {"bg": "light", "k": R, "h": "A scorecard, filled in.", "card": {"hi": 0, "st": "gyryg", "meta": "Example"}, "after": "Yours comes with your top three fixes."},
+  "cap_g": f"This is an example of a finished scorecard. Green means leave it alone, yellow means it needs attention, and red means fix it first.\n\nWant to see yours? For home service companies spending $1,500 or more a month on ads: {URL}",
+  "text": {"bg": "dark", "quote": True, "h": "You do not have to love marketing. You do need to see *what it bought.*", "hs": 72},
+  "cap_t": "You do not have to love marketing. You do need to see what it bought.\n\nWhat did yours buy last month?"},
+
+ {"n": 29, "date": "2027-01-07", "li": True,
+  "carousel": [
+   {"bg": "dark", "k": "Before you spend another dollar", "h": "Five questions. Answer all five and *you may not need us.*", "hs": 70},
+   {"bg": "light", "k": "The five", "h": "Ask them in this order.", "hs": 66, "list": ["Whose name is on the ad account?", "Are calls, forms and messages counted?", "What did Google and Meta charge last month?", "What does a lead cost you?", "Where does the ad send people?"]},
+   {"bg": "deep", "h": "Clear answers to all five mean your setup is sound.", "hs": 72, "p": "Keep going, and check again in six months."},
+   {"bg": "light", "h": "One fuzzy answer is normal.", "p": "Ask whoever runs your ads. It is often a quick fix."},
+   {"bg": "light", "h": "Three or more is worth a second look.", "p": "That is what the review is for."},
+   cta("Want all five checked?", 0)],
+  "cap_c": f"These are the same five checks we score in an Ad Account Review. You can run them yourself today.\n\nIf every answer is clear, your setup is in good shape and you may not need us. If three or more are fuzzy, it is worth a second look.\n\nRequest an Ad Account Review: {URL}",
+  "graphic": {"bg": "light", "k": M, "h": "Your numbers. Four blanks to fill in.", "hs": 76, "doc": {"title": "LAST MONTH", "meta": "Yours", "rows": [["Ad spend", "$ ________"], ["Real leads", "________"], ["Booked jobs from ads", "________"], ["Cost per booked job", "$ ________", "hi"]]}},
+  "cap_g": "Save this one. Four blanks: what you spent, how many real leads came in, how many jobs booked, and what each job cost in ads.\n\nIf you can fill them in, you are in control of your ad budget. Which blank is hardest for you?",
+  "text": {"bg": "dark", "k": "This week", "h": "Ask for the login to your ad account.", "sub": "It answers the first of the five questions."},
+  "cap_t": "One thing to do this week: ask for the login to your own ad account.\n\nYou will learn whose name is on it, who has access and what was spent. Have you ever logged in to yours?"},
+
+ {"n": 30, "date": "2027-01-08", "li": True,
+  "carousel": [
+   {"bg": "dark", "k": R, "h": "Start to finish, *in five steps.*"},
+   {"bg": "light", "k": "How it works", "h": "Five steps.", "list": ["You request the review.", "We look at your ad accounts.", "We score five checks green, yellow or red.", "We walk you through the one-page scorecard.", "You leave with your top three fixes."]},
+   {"bg": "light", "k": "Who it is for", "h": "Home service companies spending $1,500 or more a month on ads.", "hs": 70},
+   {"bg": "deep", "k": "What it can lead to", "h": "Monthly ad management, if you want the help.", "hs": 72, "p": "Your account, your card, our fee on its own line."},
+   {"bg": "dark", "h": "The five checks.", "card": {"hi": 0}},
+   {"bg": "dark", "h": "Request yours.", "p": STD, "url": True}],
+  "cap_c": f"Thirty days of posts come down to this: five checks, one page and a 15-minute call.\n\nIf you spend $1,500 or more a month on ads and cannot say what it bought, this is the place to start.\n\nRequest your Ad Account Review: {URL}",
+  "graphic": {"bg": "deep", "k": R, "h": "Five checks. One page. 15 minutes.", "url": True},
+  "cap_g": f"Five checks. One page. 15 minutes.\n\nFor home service companies spending $1,500 or more a month on ads. Request yours: {URL}",
+  "text": {"bg": "dark", "k": "One number to carry", "h": "What did a booked job cost you last month?", "hs": 76},
+  "cap_t": "One number to carry into the rest of the year: what did a booked job cost you last month?\n\nIf you know it, you are ahead. If you do not, that is the first thing to find out."},
+]
+if __name__ == "__main__":
+    build(DAYS, "b5")
