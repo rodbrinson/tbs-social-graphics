@@ -107,11 +107,13 @@ DAYS = [
 REPO = "/home/claude/tbs-social-graphics/brands/brinson-designs/2026-12"
 RAW = "https://raw.githubusercontent.com/rodbrinson/tbs-social-graphics/bdi-home-service-ads/brands/brinson-designs/2026-12"
 
-def build(days, tag):
+def build(days, tag, REPO=REPO, RAW=RAW):
     posts = {}
     for d in days:
         p = f"d{d['n']:02d}"
-        posts[f"{p}-carousel"] = d["carousel"]; posts[f"{p}-graphic"] = [d["graphic"]]; posts[f"{p}-text"] = [d["text"]]
+        if d.get("carousel"): posts[f"{p}-carousel"] = d["carousel"]
+        if d.get("graphic"): posts[f"{p}-graphic"] = [d["graphic"]]
+        if d.get("text"): posts[f"{p}-text"] = [d["text"]]
     out = f"/home/claude/bdi-samples/out-{tag}"
     files, warn = asyncio.run(E.render(posts, out))
     for f in files: Image.open(f"{out}/{f}.png").convert("RGB").save(f"{REPO}/{f}.jpg", quality=88)
@@ -129,11 +131,11 @@ def build(days, tag):
         if "threads" in nets: assert len(text) <= 500, (d["n"], t, len(text))
         pay.append({"date": f"{d['date']}T{t}:00-05:00", "info": json.dumps(info, ensure_ascii=False)})
     for d in days:
-        p = f"d{d['n']:02d}"; car = [f"{p}-carousel-{i+1:02d}" for i in range(len(d["carousel"]))]
-        P(d, "10:05", ["instagram", "facebook", "threads"], d["cap_t"], [f"{p}-text"])
-        if d["li"]: P(d, "11:05", ["linkedin"], d["cap_c"], car)
-        P(d, "12:05", ["instagram", "facebook", "threads"], d["cap_c"], car)
-        P(d, "19:05", ["instagram", "facebook", "threads"], d["cap_g"], [f"{p}-graphic"])
+        p = f"d{d['n']:02d}"; car = [f"{p}-carousel-{i+1:02d}" for i in range(len(d.get("carousel", [])))]
+        if d.get("text"): P(d, "10:05", ["instagram", "facebook", "threads"], d["cap_t"], [f"{p}-text"])
+        if d.get("li") and car: P(d, "11:05", ["linkedin"], d["cap_c"], car)
+        if car: P(d, "12:05", ["instagram", "facebook", "threads"], d["cap_c"], car)
+        if d.get("graphic"): P(d, d.get("g_time", "19:05"), ["instagram", "facebook", "threads"], d["cap_g"], [f"{p}-graphic"])
     json.dump(pay, open(f"/home/claude/bdi-samples/payloads-{tag}.json", "w"), ensure_ascii=False, indent=0)
     alltext = json.dumps(days, ensure_ascii=False)
     assert "—" not in alltext and "–" not in alltext
